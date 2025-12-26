@@ -1,0 +1,13 @@
+**pycache**
+**pyc
+
+**.env**
+!.env.example
+
+**.txt
+**.json
+
+index.faiss
+chunk_store.json
+
+.vscode
